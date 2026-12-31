@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "enhancedgui",
+  "version": "1.0.0",
+  "name": "Enhanced GUI",
+  "description": "Improved GUI with entity highlighter, extended interaction range, enlarged hitboxes and up to 10 blocks reach.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.enderdev.enhancedgui.EnhancedGui"],
+    "client": ["com.enderdev.enhancedgui.client.EnhancedGuiClient"]
+  },
+  "mixins": [
+    "enhancedgui.mixins.json"
+  ]
+}

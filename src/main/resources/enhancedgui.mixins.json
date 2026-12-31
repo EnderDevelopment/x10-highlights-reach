@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.enderdev.enhancedgui.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityDimensionsMixin",
+    "InteractionRangeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
